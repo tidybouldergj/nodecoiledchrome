@@ -17,14 +17,6 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void geometric_sum() {
     int acc = 0;
     int term = 1;
@@ -33,17 +25,14 @@ void geometric_sum() {
 }
 
 extern "C" int hidden_meadow();
-extern "C" void amber_kite();
-extern "C" void radiant_prism();
-extern "C" void subtle_haven();
+extern "C" void quiet_thorn();
+extern "C" void hidden_signal();
 
 int main() {
     sum_evens();
     is_palindrome();
-    pick_max();
     geometric_sum();
-    amber_kite();
-    radiant_prism();
-    subtle_haven();
+    quiet_thorn();
+    hidden_signal();
     return hidden_meadow();
 }
